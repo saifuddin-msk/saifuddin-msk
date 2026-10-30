@@ -39,4 +39,4 @@ I am an experienced **DevOps professional** with **8 years of experience** in IT
 
 I'm always interested in learning, collaborating, and sharing ideas about AWS, DevOps, cloud infrastructure, and automation.
 
-Thanks for visiting my profile! 🚀
+Thanks for visiting my profile! 
